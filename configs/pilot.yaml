@@ -1,0 +1,25 @@
+experiment:
+  name: "day2_pilot"
+  seed: 42
+
+dataset:
+  name: "google/fleurs"
+  split: "test"
+  languages:
+    - "en_us"
+    - "hi_in"
+    - "ta_in"
+  pilot_samples_per_language: 20
+
+audio:
+  target_sample_rate: 16000
+  target_channels: 1
+  min_duration_s: 0.2
+  max_duration_s: 30.0
+
+noise:
+  type: "gaussian_white"
+  snr_levels_db:
+    - 20.0
+    - 10.0
+    - 5.0
