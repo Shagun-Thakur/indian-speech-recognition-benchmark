@@ -1,5 +1,5 @@
 experiment:
-  name: "day2_pilot"
+  name: "fleurs_pilot"
   seed: 42
 
 dataset:
